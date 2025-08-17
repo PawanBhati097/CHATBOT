@@ -4,7 +4,7 @@ let chatContainer = document.querySelector(".chat-container");
 let btn = document.querySelector(".btn");
 let userMessage = null;
 
-const Api_url = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=AIzaSyBL8RqGesT7jg-x8fWP4znFu3KR40c5ljk';
+const Api_url = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=XXXXXXXXXXXXXXX;
 
 function createChatBox(html, className) {
     const div = document.createElement("div");
@@ -73,4 +73,5 @@ btn.addEventListener("click", () => {
         prompt.value = ""; // Clear input field
         showLoading(); // Show loading immediately
     }
+
 });
